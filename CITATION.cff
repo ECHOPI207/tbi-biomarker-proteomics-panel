@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite the dataset papers below."
+title: "TBI Biomarker Proteomics Panel — GFAP, S100B and UCHL1 in Human Blood and CSF Proteomics"
+authors:
+  - family-names: "Mohamed"
+    given-names: "Mohamed Mostafa"
+references:
+  - type: article
+    title: "Proteomic signatures of traumatic brain injury in polytrauma"
+    authors:
+      - family-names: "Leppik"
+        given-names: "L."
+    journal: "Medical Sciences"
+    year: 2026
+    volume: 14
+    start: 429
+    doi: "10.3390/medsci14040429"
+  - type: article
+    authors:
+      - family-names: "Shultz"
+        given-names: "S. R."
+    journal: "Journal of Neuroinflammation"
+    year: 2022
+    volume: 19
+    start: 291
+    identifiers:
+      - type: other
+        value: "PMID: 36482407"
+        description: "PubMed ID"
+  - type: article
+    title: "Integration of proteomics and bioinformatics in traumatic brain injury biomarker discovery"
+    authors:
+      - family-names: "Mohamed"
+        given-names: "Mohamed Mostafa"
+      - family-names: "El-Absawy"
+        given-names: "Elsayed Abdelkhalik Ahmed"
+      - family-names: "Ahmed"
+        given-names: "Hala Mustafa"
+      - family-names: "Hasan"
+        given-names: "Mohamed E."
+    journal: "BioTechnologia"
+    year: 2025
+    volume: 106
+    issue: 2
+    start: 123
+    end: 150
+    doi: "10.5114/bta/202470"

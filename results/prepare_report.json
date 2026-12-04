@@ -1,0 +1,38 @@
+{
+  "protein_groups_file": "data/raw/txt/proteinGroups.csv",
+  "rows_raw": 1644,
+  "removed_reverse": 20,
+  "removed_contaminant": 28,
+  "removed_only_by_site": 19,
+  "removed_single_peptide": 163,
+  "rows_after_filters": 1414,
+  "n_channels": 110,
+  "near_empty_channels": [
+    "Reporter intensity corrected 5 Set10",
+    "Reporter intensity corrected 7 Set10",
+    "Reporter intensity corrected 9 Set10",
+    "Reporter intensity corrected 11 Set10",
+    "Reporter intensity corrected 4 Set3",
+    "Reporter intensity corrected 9 Set3",
+    "Reporter intensity corrected 11 Set3"
+  ],
+  "n_channels_not_near_empty": 103,
+  "channel1_cross_plex_median_correlation": 0.9275919754515646,
+  "all_channel_pairs_median_correlation": 0.8308257327930838,
+  "panel_genes_present": {
+    "GFAP": true,
+    "S100B": true,
+    "UCHL1": true
+  },
+  "GFAP_channels_quantified": 108,
+  "S100B_channels_quantified": 103,
+  "UCHL1_channels_quantified": 107,
+  "study_expected": {
+    "samples": 91,
+    "tbi_samples": 80,
+    "tbi_patients": 16,
+    "controls": 11,
+    "channels_total": 110
+  },
+  "annotation_status": "BLOCKED: no channel-to-sample mapping in archive/paper/PRIDE/SDRF; 91 samples cannot be assigned to 110 channels from public sources"
+}

@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+data/raw/txt.7z
+data/raw/txt/
+data/raw/pxd079127/report_*.tsv
+data/raw/pxd079127/report_*.log.txt

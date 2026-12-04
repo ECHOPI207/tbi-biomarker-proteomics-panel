@@ -1,0 +1,7 @@
+gene,present_in_matrix,rows_in_unfiltered_report,group,n_patients,n_detected,detection_rate,median_log2_maxlfq
+GFAP,False,0.0,,,,,
+S100B,True,,Healthy,23.0,0.0,0.0,
+S100B,True,,PT,30.0,21.0,0.7,9.296735605478442
+S100B,True,,TBI,24.0,10.0,0.4166666666666667,9.10568666119317
+S100B,True,,TBI_PT,29.0,22.0,0.7586206896551724,8.84603900022599
+UCHL1,False,0.0,,,,,

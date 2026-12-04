@@ -1,0 +1,27 @@
+{
+  "url": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/03/PXD035289/txt.7z",
+  "archive": "data/raw/txt.7z",
+  "archive_bytes": 1775822807,
+  "archive_sha256": "10640fa06997fa5cbc833d765421fb1e1dd4fe85f3e2eb7e10a434ae7f9316c3",
+  "files": [
+    "txt",
+    "txt/.Rhistory",
+    "txt/Oxidation (M)Sites.txt",
+    "txt/allPeptides.txt",
+    "txt/evidence.txt",
+    "txt/libraryMatch.txt",
+    "txt/matchedFeatures.txt",
+    "txt/modificationSpecificPeptides.txt",
+    "txt/ms3Scans.txt",
+    "txt/msms.txt",
+    "txt/msmsScans.txt",
+    "txt/mzRange.txt",
+    "txt/parameters.txt",
+    "txt/peptides.txt",
+    "txt/proteinGroups.csv",
+    "txt/summary.txt",
+    "txt/tables.pdf"
+  ],
+  "pride_accession": "PXD035289",
+  "citation": "Shultz SR et al. J Neuroinflammation 2022; PMID 36482407"
+}

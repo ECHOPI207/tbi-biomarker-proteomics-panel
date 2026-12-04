@@ -1,0 +1,41 @@
+{
+  "descriptive": {
+    "n_proteins_complete_case_pca": 649,
+    "pc1_variance": 0.19883482304912337,
+    "pc2_variance": 0.15466795286423493,
+    "panel": [
+      {
+        "gene": "GFAP",
+        "present": true,
+        "channels_quantified": 108,
+        "median_log2_norm": 5.447465270952357,
+        "iqr_log2_norm": 3.4112390674325264,
+        "min_log2_norm": -1.9124817911012268,
+        "max_log2_norm": 9.444372738211783
+      },
+      {
+        "gene": "S100B",
+        "present": true,
+        "channels_quantified": 103,
+        "median_log2_norm": 0.7849680091384279,
+        "iqr_log2_norm": 2.8474881722937884,
+        "min_log2_norm": -5.426456578484666,
+        "max_log2_norm": 3.7526149550872994
+      },
+      {
+        "gene": "UCHL1",
+        "present": true,
+        "channels_quantified": 107,
+        "median_log2_norm": 1.9893452840970838,
+        "iqr_log2_norm": 2.661779050301897,
+        "min_log2_norm": -4.649630211878117,
+        "max_log2_norm": 5.084589010222864
+      }
+    ]
+  },
+  "supervised": {
+    "status": "BLOCKED \u2014 sample_annotation.csv absent",
+    "reason": "PXD035289 deposits no TMT channel-to-sample mapping (checked: SEARCH archive contents, paper full text and supplements, PRIDE project metadata and SDRF endpoints, community SDRF repository). 91 samples cannot be assigned to 110 channels from public sources, and inferring labels from expression would make classifier evaluation circular.",
+    "unblock": "Obtain the channel map from the study authors (corresponding author: Bridgette D. Semple, Monash University) and save it as data/processed/sample_annotation.csv with columns column,patient,group,day; then rerun run_all.py."
+  }
+}

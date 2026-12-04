@@ -1,0 +1,9 @@
+model,bin,n,mean_predicted,observed_rate
+full_proteome_elasticnet,0,11,0.2670249513548008,0.45454545454545453
+full_proteome_elasticnet,1,10,0.42513418172574646,0.4
+full_proteome_elasticnet,2,10,0.528047689408156,0.5
+full_proteome_elasticnet,3,10,0.6158225636304235,0.7
+full_proteome_elasticnet,4,10,0.6890168358131675,0.5
+full_proteome_elasticnet,5,10,0.7357407760420527,0.8
+full_proteome_elasticnet,6,10,0.7925619242007925,0.9
+full_proteome_elasticnet,7,11,0.8409402607511446,0.8181818181818182

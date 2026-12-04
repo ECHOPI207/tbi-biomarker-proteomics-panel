@@ -1,0 +1,379 @@
+{
+  "fraction": "neat",
+  "fraction_label": "neat plasma",
+  "n_patients": 106,
+  "group_counts": {
+    "PT": 30,
+    "TBI_PT": 29,
+    "Healthy": 24,
+    "TBI": 23
+  },
+  "panel_present": {
+    "GFAP": false,
+    "S100B": false,
+    "UCHL1": false
+  },
+  "contrasts": {
+    "any_tbi_vs_pt_no_tbi": {
+      "contrast": "any_tbi_vs_pt_no_tbi",
+      "n_pos": 52,
+      "n_neg": 30,
+      "pos_groups": [
+        "TBI",
+        "TBI_PT"
+      ],
+      "neg_groups": [
+        "PT"
+      ],
+      "n_proteins_tested": 555,
+      "n_significant_fdr05": 27,
+      "panel_ranks": {
+        "GFAP": {
+          "tested": false
+        },
+        "S100B": {
+          "tested": false
+        },
+        "UCHL1": {
+          "tested": false
+        }
+      },
+      "top10_by_padj": [
+        {
+          "gene": "HSPA1A;HSPA1B",
+          "log2fc": -0.920394007616423,
+          "padj_bh": 0.005865623516688117,
+          "univariate_auroc": 0.20144927536231885
+        },
+        {
+          "gene": "MSN",
+          "log2fc": -0.6762427238573316,
+          "padj_bh": 0.005865623516688117,
+          "univariate_auroc": 0.22091503267973855
+        },
+        {
+          "gene": "TKT",
+          "log2fc": -0.8366474128176353,
+          "padj_bh": 0.005865623516688117,
+          "univariate_auroc": 0.2150326797385621
+        },
+        {
+          "gene": "HIST1H4A",
+          "log2fc": -1.925072813620595,
+          "padj_bh": 0.007872562590961859,
+          "univariate_auroc": 0.2463768115942029
+        },
+        {
+          "gene": "HSPA8",
+          "log2fc": -0.8421537279554698,
+          "padj_bh": 0.007872562590961859,
+          "univariate_auroc": 0.21266666666666667
+        },
+        {
+          "gene": "CORO1A",
+          "log2fc": -0.7347963595763574,
+          "padj_bh": 0.007872562590961859,
+          "univariate_auroc": 0.22068965517241376
+        },
+        {
+          "gene": "LDHA",
+          "log2fc": -0.8863843315085251,
+          "padj_bh": 0.007872562590961859,
+          "univariate_auroc": 0.19084967320261437
+        },
+        {
+          "gene": "GPI",
+          "log2fc": -0.9793875992415515,
+          "padj_bh": 0.008886995153552985,
+          "univariate_auroc": 0.23037037037037036
+        },
+        {
+          "gene": "PGK1",
+          "log2fc": -0.7892160998379598,
+          "padj_bh": 0.008886995153552985,
+          "univariate_auroc": 0.20272108843537412
+        },
+        {
+          "gene": "H2AFJ;HIST1H2AD;HIST1H2AG;HIST1H2AH;HIST1H2AJ;HIST2H2AA3;HIST2H2AC",
+          "log2fc": -1.7816866630994035,
+          "padj_bh": 0.009345843685405367,
+          "univariate_auroc": 0.24137931034482762
+        }
+      ],
+      "panel_detection_in_contrast": {
+        "GFAP": {
+          "tbi": 0.0,
+          "no_tbi": 0.0
+        },
+        "S100B": {
+          "tbi": 0.0,
+          "no_tbi": 0.0
+        },
+        "UCHL1": {
+          "tbi": 0.0,
+          "no_tbi": 0.0
+        }
+      },
+      "panel_usable": [],
+      "panel_dropped_below_30pct_detection": [
+        "GFAP",
+        "S100B",
+        "UCHL1"
+      ],
+      "full_proteome_features_ge50pct_detection": 481,
+      "models": {
+        "full_proteome_elasticnet": {
+          "auroc": 0.6903846153846154,
+          "auroc_ci95": [
+            0.5689890694411971,
+            0.8002669795726957
+          ],
+          "sensitivity@0.5": 0.8076923076923077,
+          "specificity@0.5": 0.43333333333333335,
+          "ece": 0.08213679364642996,
+          "calibration": [
+            {
+              "bin": 0,
+              "n": 11,
+              "mean_predicted": 0.2670249513548008,
+              "observed_rate": 0.45454545454545453
+            },
+            {
+              "bin": 1,
+              "n": 10,
+              "mean_predicted": 0.42513418172574646,
+              "observed_rate": 0.4
+            },
+            {
+              "bin": 2,
+              "n": 10,
+              "mean_predicted": 0.528047689408156,
+              "observed_rate": 0.5
+            },
+            {
+              "bin": 3,
+              "n": 10,
+              "mean_predicted": 0.6158225636304235,
+              "observed_rate": 0.7
+            },
+            {
+              "bin": 4,
+              "n": 10,
+              "mean_predicted": 0.6890168358131675,
+              "observed_rate": 0.5
+            },
+            {
+              "bin": 5,
+              "n": 10,
+              "mean_predicted": 0.7357407760420527,
+              "observed_rate": 0.8
+            },
+            {
+              "bin": 6,
+              "n": 10,
+              "mean_predicted": 0.7925619242007925,
+              "observed_rate": 0.9
+            },
+            {
+              "bin": 7,
+              "n": 11,
+              "mean_predicted": 0.8409402607511446,
+              "observed_rate": 0.8181818181818182
+            }
+          ]
+        },
+        "majority_class": {
+          "auroc": 0.5,
+          "auroc_ci95": [
+            0.5,
+            0.5
+          ],
+          "sensitivity@0.5": 1.0,
+          "specificity@0.5": 0.0,
+          "ece": 0.36585365853658536,
+          "calibration": []
+        }
+      }
+    },
+    "isolated_tbi_vs_pt_no_tbi": {
+      "contrast": "isolated_tbi_vs_pt_no_tbi",
+      "n_pos": 23,
+      "n_neg": 30,
+      "pos_groups": [
+        "TBI"
+      ],
+      "neg_groups": [
+        "PT"
+      ],
+      "n_proteins_tested": 492,
+      "n_significant_fdr05": 90,
+      "panel_ranks": {
+        "GFAP": {
+          "tested": false
+        },
+        "S100B": {
+          "tested": false
+        },
+        "UCHL1": {
+          "tested": false
+        }
+      },
+      "top10_by_padj": [
+        {
+          "gene": "LDHA",
+          "log2fc": -1.3645662934170133,
+          "padj_bh": 7.371888622479839e-07,
+          "univariate_auroc": 0.06818181818181818
+        },
+        {
+          "gene": "PGK1",
+          "log2fc": -1.0766749138425649,
+          "padj_bh": 3.3088593751991606e-06,
+          "univariate_auroc": 0.09833333333333331
+        },
+        {
+          "gene": "MSN",
+          "log2fc": -0.9285664844660353,
+          "padj_bh": 3.3088593751991606e-06,
+          "univariate_auroc": 0.10303030303030301
+        },
+        {
+          "gene": "HSPA8",
+          "log2fc": -1.2353852932912872,
+          "padj_bh": 3.3088593751991606e-06,
+          "univariate_auroc": 0.09999999999999998
+        },
+        {
+          "gene": "GPI",
+          "log2fc": -1.5177775990964566,
+          "padj_bh": 5.086627164916336e-06,
+          "univariate_auroc": 0.11568627450980391
+        },
+        {
+          "gene": "HSP90AA1",
+          "log2fc": -1.36604581740748,
+          "padj_bh": 7.6162893175733646e-06,
+          "univariate_auroc": 0.09999999999999999
+        },
+        {
+          "gene": "LTA4H",
+          "log2fc": -0.7857292157847198,
+          "padj_bh": 1.1873637261493576e-05,
+          "univariate_auroc": 0.12643678160919541
+        },
+        {
+          "gene": "ENO1",
+          "log2fc": -1.1807186854928116,
+          "padj_bh": 1.1873637261493576e-05,
+          "univariate_auroc": 0.1333333333333333
+        },
+        {
+          "gene": "HSPA1A;HSPA1B",
+          "log2fc": -1.1687530468547642,
+          "padj_bh": 1.1873637261493576e-05,
+          "univariate_auroc": 0.12745098039215685
+        },
+        {
+          "gene": "TRAP1",
+          "log2fc": -2.14543459195448,
+          "padj_bh": 1.1873637261493576e-05,
+          "univariate_auroc": 0.04545454545454545
+        }
+      ],
+      "panel_detection_in_contrast": {
+        "GFAP": {
+          "tbi": 0.0,
+          "no_tbi": 0.0
+        },
+        "S100B": {
+          "tbi": 0.0,
+          "no_tbi": 0.0
+        },
+        "UCHL1": {
+          "tbi": 0.0,
+          "no_tbi": 0.0
+        }
+      },
+      "panel_usable": [],
+      "panel_dropped_below_30pct_detection": [
+        "GFAP",
+        "S100B",
+        "UCHL1"
+      ],
+      "full_proteome_features_ge50pct_detection": 478,
+      "models": {
+        "full_proteome_elasticnet": {
+          "auroc": 0.844927536231884,
+          "auroc_ci95": [
+            0.7228571428571429,
+            0.9439895677161418
+          ],
+          "sensitivity@0.5": 0.9130434782608695,
+          "specificity@0.5": 0.8,
+          "ece": 0.19363168518679383,
+          "calibration": [
+            {
+              "bin": 0,
+              "n": 7,
+              "mean_predicted": 0.11522263621080632,
+              "observed_rate": 0.0
+            },
+            {
+              "bin": 1,
+              "n": 7,
+              "mean_predicted": 0.22319575940271458,
+              "observed_rate": 0.0
+            },
+            {
+              "bin": 2,
+              "n": 6,
+              "mean_predicted": 0.30547230307913853,
+              "observed_rate": 0.16666666666666666
+            },
+            {
+              "bin": 3,
+              "n": 7,
+              "mean_predicted": 0.41103528831236025,
+              "observed_rate": 0.2857142857142857
+            },
+            {
+              "bin": 4,
+              "n": 6,
+              "mean_predicted": 0.5397149536882059,
+              "observed_rate": 1.0
+            },
+            {
+              "bin": 5,
+              "n": 7,
+              "mean_predicted": 0.5892896181591551,
+              "observed_rate": 0.5714285714285714
+            },
+            {
+              "bin": 6,
+              "n": 6,
+              "mean_predicted": 0.6751647306733215,
+              "observed_rate": 0.8333333333333334
+            },
+            {
+              "bin": 7,
+              "n": 7,
+              "mean_predicted": 0.7484887028432629,
+              "observed_rate": 0.7142857142857143
+            }
+          ]
+        },
+        "majority_class": {
+          "auroc": 0.5,
+          "auroc_ci95": [
+            0.5,
+            0.5
+          ],
+          "sensitivity@0.5": 1.0,
+          "specificity@0.5": 0.0,
+          "ece": 0.5660377358490566,
+          "calibration": []
+        }
+      }
+    }
+  }
+}

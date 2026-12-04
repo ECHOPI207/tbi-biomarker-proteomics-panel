@@ -1,0 +1,190 @@
+{
+  "dataset": "PXD079127",
+  "publication": "Leppik et al. Med Sci 2026;14:429 (DOI 10.3390/medsci14040429, PMID 42646564)",
+  "neat_group_counts": {
+    "PT": 30,
+    "TBI_PT": 29,
+    "Healthy": 24,
+    "TBI": 23
+  },
+  "bead_group_counts": {
+    "PT": 30,
+    "TBI_PT": 29,
+    "TBI": 24,
+    "Healthy": 23
+  },
+  "one_sample_per_patient_neat": true,
+  "one_sample_per_patient_bead": true,
+  "group_disagreements_between_fractions": 0,
+  "patients_neat_only": [
+    109
+  ],
+  "patients_bead_only": [
+    96
+  ],
+  "paper_cohort_counts": {
+    "TBI": 23,
+    "TBI_PT": 22,
+    "PT": 30,
+    "Healthy": 24
+  },
+  "grouping_vs_paper_note": "Grouping lists carry 29 TBI_PT samples vs 22 PT-TBI patients in the paper abstract; all other groups match exactly. The deposited grouping lists are used as-is (they define the analysed runs); the difference is recorded, not silently reconciled.",
+  "demographics_available": false,
+  "demographics_note": "Grouping lists contain only run name and group; no per-patient sex or age is deposited, so fairness slices cannot be computed.",
+  "fractions": {
+    "neat": {
+      "report_file": "report_conventional_final_analysis.tsv",
+      "report_bytes": 993108342,
+      "size_matches_pride": true,
+      "report_rows_raw": 780028,
+      "report_runs_raw": 121,
+      "panel_rows_in_unfiltered_report": {
+        "GFAP": 0,
+        "S100B": 0,
+        "UCHL1": 0
+      },
+      "rows_after_fdr_filters": 740741,
+      "runs_in_report_not_in_grouping": 14,
+      "unlabelled_run_names": [
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p100_S2-A4_1_8898",
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p11_S1-A11_1_8790",
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p14_S1-B2_1_8793",
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p1_S1-A1_1_8778",
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p23_S1-B11_1_8804",
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p28_S1-C4_1_8809",
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p41_S1-D5_1_8827",
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p45_S1-D9_1_8832",
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p68_S1-F8_1_8861",
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p69_S1-F9_1_8863",
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p76_S1-G4_1_8871",
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p83_S1-G11_1_8880",
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p88_S1-H4_1_8885",
+        "20250919_SP_60SPD_ZauckeCoopWithHC_conv_p93_S1-H9_1_8892"
+      ],
+      "grouping_runs_absent_from_report": [],
+      "rows_labelled": 664572,
+      "multi_gene_groups_collapsed_by_max": 4576,
+      "matrix_patients": 106,
+      "matrix_genes": 984,
+      "one_sample_per_patient": true,
+      "pg_vs_genes_maxlfq_log2_correlation": {
+        "GFAP": null,
+        "S100B": null,
+        "UCHL1": null
+      },
+      "panel_detection": [
+        {
+          "gene": "GFAP",
+          "present_in_matrix": false,
+          "rows_in_unfiltered_report": 0
+        },
+        {
+          "gene": "S100B",
+          "present_in_matrix": false,
+          "rows_in_unfiltered_report": 0
+        },
+        {
+          "gene": "UCHL1",
+          "present_in_matrix": false,
+          "rows_in_unfiltered_report": 0
+        }
+      ],
+      "median_genes_quantified_per_patient": 452.5
+    },
+    "ev": {
+      "report_file": "report_MagNet_final_analysis.tsv",
+      "report_bytes": 2919058391,
+      "size_matches_pride": true,
+      "report_rows_raw": 2269008,
+      "report_runs_raw": 125,
+      "panel_rows_in_unfiltered_report": {
+        "GFAP": 0,
+        "S100B": 120,
+        "UCHL1": 0
+      },
+      "rows_after_fdr_filters": 2171567,
+      "runs_in_report_not_in_grouping": 19,
+      "unlabelled_run_names": [
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_QCpool5_S2-H1_1_7410",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_QCpool6_S2-H2_1_7425",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_QCpool7_S2-H3_1_7441",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_QCpool8_S2-H4_1_7456",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_QCpool9_S2-H5_1_7466",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p109_S2-B1_1_7373",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p11_S1-A11_1_7353",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p14_S1-B2_1_7356",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p1_S1-A1_1_7341",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p23_S1-B11_1_7367",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p28_S1-C4_1_7372",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p41_S1-D5_1_7390",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p45_S1-D9_1_7395",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p68_S1-F8_1_7424",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p69_S1-F9_1_7426",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p76_S1-G4_1_7434",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p83_S1-G11_1_7443",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p88_S1-H4_1_7448",
+        "20250613_SP_30SPD_ZauckeCoopWithHC_MagNet_p93_S1-H9_1_7455"
+      ],
+      "grouping_runs_absent_from_report": [],
+      "rows_labelled": 1824760,
+      "multi_gene_groups_collapsed_by_max": 102767,
+      "matrix_patients": 106,
+      "matrix_genes": 4528,
+      "one_sample_per_patient": true,
+      "pg_vs_genes_maxlfq_log2_correlation": {
+        "GFAP": null,
+        "S100B": 1.0,
+        "UCHL1": null
+      },
+      "panel_detection": [
+        {
+          "gene": "GFAP",
+          "present_in_matrix": false,
+          "rows_in_unfiltered_report": 0
+        },
+        {
+          "gene": "S100B",
+          "present_in_matrix": true,
+          "group": "Healthy",
+          "n_patients": 23,
+          "n_detected": 0,
+          "detection_rate": 0.0,
+          "median_log2_maxlfq": null
+        },
+        {
+          "gene": "S100B",
+          "present_in_matrix": true,
+          "group": "PT",
+          "n_patients": 30,
+          "n_detected": 21,
+          "detection_rate": 0.7,
+          "median_log2_maxlfq": 9.296735605478442
+        },
+        {
+          "gene": "S100B",
+          "present_in_matrix": true,
+          "group": "TBI",
+          "n_patients": 24,
+          "n_detected": 10,
+          "detection_rate": 0.4166666666666667,
+          "median_log2_maxlfq": 9.10568666119317
+        },
+        {
+          "gene": "S100B",
+          "present_in_matrix": true,
+          "group": "TBI_PT",
+          "n_patients": 29,
+          "n_detected": 22,
+          "detection_rate": 0.7586206896551724,
+          "median_log2_maxlfq": 8.84603900022599
+        },
+        {
+          "gene": "UCHL1",
+          "present_in_matrix": false,
+          "rows_in_unfiltered_report": 0
+        }
+      ],
+      "median_genes_quantified_per_patient": 2404.5
+    }
+  }
+}

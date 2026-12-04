@@ -1,0 +1,30 @@
+{
+  "accession": "PXD079127",
+  "source": "PRIDE archive, https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/09/PXD079127/",
+  "files": {
+    "GroupingList_NeatPlasma_Analysis.txt": {
+      "bytes": 7311,
+      "sha256": "33168be671d5c8928992c7b6996b9a7a5bae3517a5704458fbcfd7b2921a7c23"
+    },
+    "GroupingList_BeadTreated_Plasma_Analysis.txt": {
+      "bytes": 7519,
+      "sha256": "e7a6376fddbf2d1b5daa00ca1ac6e05abf25702316135f5c3463eab25ad4d9dd"
+    },
+    "report_conventional_final_analysis.tsv": {
+      "bytes": 993108342,
+      "sha256": "8e771931701a61e2d4f18f140c4de6059baaeb631c109971e5325348048f2f0c",
+      "expected_bytes_from_pride_api": 993108342,
+      "size_matches_pride": true
+    },
+    "report_MagNet_final_analysis.tsv": {
+      "bytes": 2919058391,
+      "sha256": "40bf5dbfb7eae73eb9860e89e370cddcbb6c1c8c02d622eae95af05c8db3767f",
+      "expected_bytes_from_pride_api": 2919058391,
+      "size_matches_pride": true
+    },
+    "report_conventional_final_analysis.log.txt": {
+      "bytes": 303374,
+      "sha256": "65cf12557514a3afffc2af2066bad68acd8d8ceafd633f9a04ec787820a72f06"
+    }
+  }
+}
