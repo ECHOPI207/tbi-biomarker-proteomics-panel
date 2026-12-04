@@ -37,7 +37,7 @@ ECE calibration.
 | Neat, any TBI vs PT-no-TBI | Full proteome | 0.690 (0.569–0.800) | 0.81 / 0.43 | 0.082 |
 | Neat, isolated TBI vs PT-no-TBI | Full proteome | 0.845 (0.723–0.944) | 0.91 / 0.80 | 0.194 |
 | EV, any TBI vs PT-no-TBI | S100B only | 0.608 (0.476–0.743) | 0.98 / 0.10 | 0.077 |
-| EV, any TBI vs PT-no-TBI | Full proteome | 0.770 (0.649–0.879) | 0.87 / 0.60 | 0.098 |
+| EV, any TBI vs PT-no-TBI | Full proteome | 0.770 (0.649–0.879) | 0.87 / 0.57 | 0.095 |
 | EV, isolated TBI vs PT-no-TBI | S100B only | 0.409 (0.263–0.563) | 0.00 / 0.97 | 0.026 |
 | EV, isolated TBI vs PT-no-TBI | Full proteome | 0.972 (0.930–0.999) | 1.00 / 0.83 | 0.175 |
 

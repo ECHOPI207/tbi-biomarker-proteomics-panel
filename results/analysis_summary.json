@@ -36,6 +36,6 @@
   "supervised": {
     "status": "BLOCKED \u2014 sample_annotation.csv absent",
     "reason": "PXD035289 deposits no TMT channel-to-sample mapping (checked: SEARCH archive contents, paper full text and supplements, PRIDE project metadata and SDRF endpoints, community SDRF repository). 91 samples cannot be assigned to 110 channels from public sources, and inferring labels from expression would make classifier evaluation circular.",
-    "unblock": "Obtain the channel map from the study authors (corresponding author: Bridgette D. Semple, Monash University) and save it as data/processed/sample_annotation.csv with columns column,patient,group,day; then rerun run_all.py."
+    "unblock": "If a TMT channel-to-sample map becomes available, save it as data/processed/sample_annotation.csv with columns column,patient,group,day; then rerun run_all.py."
   }
 }
