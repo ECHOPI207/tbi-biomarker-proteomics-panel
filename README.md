@@ -12,7 +12,7 @@ Two public datasets, two different questions:
 | Dataset | Biofluid | Question | Status |
 |---|---|---|---|
 | PXD079127 (Leppik et al. 2026) | Plasma + EV-enriched plasma | Does the blood panel signal brain injury inside severe polytrauma? | **Analysis complete — modelled** |
-| PXD035289 (Shultz et al. 2022) | CSF | Does GFAP persist longer in CSF over days 0–10, as the thesis's buried-residue analysis predicts? | Research in Progress — prepared; blocked on missing sample/channel map |
+| PXD035289 (Shultz et al. 2022) | CSF | Does GFAP persist longer in CSF over days 0–10? (Persistence-pattern test — see the framing note under PXD035289.) | Research in Progress — prepared; blocked on missing sample/channel map |
 
 ## PXD079127 — plasma polytrauma (labelled, modelled)
 
@@ -95,8 +95,19 @@ metadata/SDRF, community SDRF). Inferring labels from expression would make
 classifier evaluation circular, so supervised CSF results are not reported.
 Supply `data/processed/sample_annotation.csv` (format in `src/analysis.py`)
 and `python run_all.py` executes differential abundance, the panel classifier
-under patient-grouped CV, and the day 0–10 persistence test of the thesis
-hypothesis (buried fractions GFAP 63.89%, S100B 66.30%, UCHL-1 57.40%).
+under patient-grouped CV, and the day 0–10 persistence test.
+
+**Framing note (updated after the structural reanalysis).** The thesis-era
+buried fractions (GFAP 63.89%, S100B 66.30%, UCHL-1 57.40%) came from
+PredictProtein sequence-predicted accessibility classes. Coordinate-based
+SASA in the companion structural reanalysis
+([tbi-biomarker-structural-reanalysis](https://github.com/ECHOPI207/tbi-biomarker-structural-reanalysis))
+does not reproduce the GFAP burial inference (0.23% buried by coordinate
+SASA), so the monomer-burial mechanism is not carried forward as a standing
+prediction. This test therefore examines the persistence pattern itself;
+any burial mechanism would operate at filament-assembly interfaces, not in
+the monomer. The thesis-era percentages above are kept only as the
+historical record of what was originally predicted.
 
 ## Methods (PXD079127)
 
