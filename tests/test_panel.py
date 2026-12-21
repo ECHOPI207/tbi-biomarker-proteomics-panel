@@ -9,11 +9,12 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from analysis import bh_fdr, evaluate_model  # noqa: E402
 from sklearn.linear_model import LogisticRegression  # noqa: E402
 from sklearn.model_selection import GroupKFold  # noqa: E402
 from sklearn.pipeline import Pipeline  # noqa: E402
 from sklearn.preprocessing import StandardScaler  # noqa: E402
+
+from analysis import bh_fdr, evaluate_model  # noqa: E402
 
 
 @pytest.fixture(scope="module")
@@ -68,8 +69,7 @@ def test_log2_values_plausible(mat):
 
 def test_plex_centring_applied(mat):
     cols = [c for c in mat.columns if c.startswith("Reporter")]
-    med = mat[cols].median()
-    # per-plex medians of centred data should be ~0 for each plex block
+    # channel-median centring leaves each TMT set block centred near 0
     for plex in ["Set1", "Set5", "Set10"]:
         pc = [c for c in cols if c.endswith(plex)]
         assert abs(mat[pc].median().median()) < 1.5
@@ -104,8 +104,12 @@ def test_evaluate_model_auroc_bounds():
     assert 0.0 <= lo <= hi <= 1.0
 
 
-def test_supervised_blocked_without_annotation():
+def test_supervised_status_recorded():
     summary = json.loads((ROOT / "results/analysis_summary.json").read_text())
-    ann = ROOT / "data/processed/sample_annotation.csv"
-    if not ann.exists():
-        assert "BLOCKED" in summary["supervised"]["status"]
+    assert summary["supervised"]["status"] in {"run"} or \
+        summary["supervised"]["status"].startswith("SKIPPED")
+
+
+def test_channel_map_is_not_committed():
+    tracked = (ROOT / ".gitignore").read_text()
+    assert "data/private/" in tracked

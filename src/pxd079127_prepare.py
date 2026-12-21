@@ -36,6 +36,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from typing import Any
 
 import numpy as np
 import pandas as pd
@@ -98,7 +99,6 @@ def build_fraction(report_path: Path, grouping: pd.DataFrame, tag: str) -> dict:
     rep["report_runs_raw"] = int(df["Run"].nunique())
     # panel presence in the unfiltered report (distinguishes "never
     # identified" from "removed by FDR filters")
-    genes_raw = set(df["Genes"].dropna().astype(str))
     rep["panel_rows_in_unfiltered_report"] = {
         g: int((df["Genes"] == g).sum()) for g in PANEL}
     df = df[(df["Q.Value"] < 0.01) & (df["PG.Q.Value"] < 0.01)]
@@ -178,7 +178,7 @@ def main() -> int:
                     "publication": "Leppik et al. Med Sci 2026;14:429 "
                                    "(DOI 10.3390/medsci14040429, PMID 42646564)"}
 
-    prov = {"accession": "PXD079127",
+    prov: dict[str, Any] = {"accession": "PXD079127",
             "source": "PRIDE archive, https://ftp.pride.ebi.ac.uk/pride/data/"
                       "archive/2026/09/PXD079127/",
             "files": {}}

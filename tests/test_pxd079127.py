@@ -9,11 +9,13 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from pxd079127_prepare import parse_grouping, patient_of  # noqa: E402
-from pxd079127_analysis import bootstrap_auroc, calibration_curve, evaluate  # noqa: E402
 from sklearn.linear_model import LogisticRegression  # noqa: E402
 from sklearn.pipeline import Pipeline  # noqa: E402
 from sklearn.preprocessing import StandardScaler  # noqa: E402
+
+from modelling import bootstrap_auroc_ci as bootstrap_auroc  # noqa: E402
+from pxd079127_analysis import calibration_curve, evaluate  # noqa: E402
+from pxd079127_prepare import parse_grouping, patient_of  # noqa: E402
 
 RAW = ROOT / "data" / "raw" / "pxd079127"
 RES = ROOT / "results" / "pxd079127"
@@ -120,6 +122,9 @@ def test_neat_models_reported(summary):
     c = summary["fractions"]["neat"]["contrasts"]["any_tbi_vs_pt_no_tbi"]
     assert c["n_pos"] == 52 and c["n_neg"] == 30
     assert "full_proteome_elasticnet" in c["models"]
+    assert "depth_only" in c["models"]
+    primary = summary["fractions"]["neat"]["contrasts"]["tbi_pt_vs_pt"]
+    assert primary["n_pos"] == 29 and primary["n_neg"] == 30
     assert "majority_class" in c["models"]
     assert c["panel_usable"] == []
     assert set(c["panel_dropped_below_30pct_detection"]) == {
@@ -135,5 +140,6 @@ def test_ev_fraction_when_built(summary):
     assert ev["n_patients"] == len(mat)
     c = ev["contrasts"]["any_tbi_vs_pt_no_tbi"]
     assert "full_proteome_elasticnet" in c["models"]
-    for g in ["GFAP", "S100B", "UCHL1"]:
-        assert g in c["panel_ranks"]
+    panel = {r["gene"] for r in c["panel_differential"]}
+    assert panel == {"S100B"}  # GFAP and UCHL1 are never identified in EV
+    assert "full_proteome_beyond_depth_run_order" in c["models"]

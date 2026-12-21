@@ -1,0 +1,35 @@
+[project]
+name = "tbi-biomarker-proteomics-panel"
+version = "0.2.0"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY"]
+ignore = ["E402", "E731", "B023", "UP047"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["analysis", "modelling", "pxd079127_analysis", "pxd079127_prepare",
+                     "pxd079127_panel_audit", "pxd035289_longitudinal", "prepare"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+check_untyped_defs = false
+files = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["src"]
+omit = ["src/download_data.py", "src/pxd079127_download.py"]
+
+[tool.coverage.report]
+fail_under = 80
+show_missing = true
