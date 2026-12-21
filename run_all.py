@@ -25,12 +25,12 @@ STEPS = [
 AUDIT = [ROOT / "data/raw/pxd079127/report_conventional_final_analysis.tsv",
          ROOT / "data/raw/pxd079127/report_MagNet_final_analysis.tsv"]
 
+
 for step in STEPS:
     print(f"\n=== {step} ===")
     subprocess.run([PY, str(ROOT / step)], check=True)
-present = [str(p) for p in AUDIT if p.exists()]
-if present:
+if all(p.exists() for p in AUDIT):
     print("\n=== src/pxd079127_panel_audit.py ===")
-    subprocess.run([PY, str(ROOT / "src/pxd079127_panel_audit.py"), *present], check=True)
+    subprocess.run([PY, str(ROOT / "src/pxd079127_panel_audit.py")], check=True)
 print("\nDone. See results/pxd079127/analysis_summary.json and "
       "results/pxd035289/analysis_summary.json")

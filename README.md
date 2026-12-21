@@ -51,7 +51,7 @@ patient on S1, so "absent in healthy volunteers" cannot be separated from a
 plate effect.
 
 An audit of the full raw DIA-NN reports (`results/pxd079127/panel_audit.json`;
-code in `src/pxd079127_panel_audit.py`) confirms this:
+run with `src/pxd079127_panel_audit.py`) confirms this:
 
 - **GFAP:** no row in either report carries GFAP as its gene, alone or in a
   multi-gene group. The GFAP accession P14136 appears in `Protein.Ids` only
