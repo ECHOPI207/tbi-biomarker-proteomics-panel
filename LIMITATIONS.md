@@ -2,11 +2,11 @@
 
 ## PXD079127 (plasma polytrauma)
 
-- **Panel not measurable:** GFAP and UCHL1 have zero exact-gene
-  identifications in both fractions; S100B only in the EV fraction. The
-  multi-gene-group and accession-level audit (`src/pxd079127_panel_audit.py`)
-  needs the raw DIA-NN reports and has to be run locally; its output is not
-  yet committed.
+- **Panel not measurable:** GFAP and UCHL1 have no identification in
+  either fraction, confirmed on the full raw reports
+  (`results/pxd079127/panel_audit.json`): GFAP's accession appears only via
+  keratin-shared peptides assigned to keratin groups. S100B is quantified in
+  the EV fraction from a single peptide, with match-between-runs on.
 - **FDR level:** the matrices use run-specific precursor and protein-group
   q-values. With 106+ runs and match-between-runs, experiment-wide filters
   (Lib.* / Global.* / GG.Q.Value) would be stricter; the audit script reports

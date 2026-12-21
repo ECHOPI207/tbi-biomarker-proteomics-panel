@@ -23,8 +23,8 @@ bootstrap CI; 10 repeated CV partitions; label-permutation test (100
 permutations) for (c) and (d).
 
 **Panel status.** GFAP and UCHL1: zero identifications in both fractions —
-untestable. S100B: EV fraction only, single-protein model with a detection
-indicator; any-TBI AUROC 0.504 (0.364–0.642), TBI_PT vs PT 0.629
+untestable. S100B: EV fraction only, quantified from one peptide (AMVALIDVFHQYSGR);
+single-protein model with a detection indicator; any-TBI AUROC 0.504 (0.364–0.642), TBI_PT vs PT 0.629
 (0.476–0.767).
 
 **Performance** (out-of-fold AUROC, 95% CI, permutation p):
