@@ -25,6 +25,20 @@ differs. In CSF, all three panel proteins rise 7–16× on day 0; GFAP decays
 with a half-life of about 2.9 days, more slowly than UCHL1 (about 1.8 days)
 and at a rate not distinguishable from S100B (about 3.7 days).
 
+![Neat plasma: genes quantified per sample against acquisition number, coloured by group](results/pxd079127/neat/figures/depth_vs_run_order.png)
+
+*Blood, neat plasma.* Each point is one patient. Polytrauma without TBI
+(orange) has the most proteins quantified per sample, isolated TBI (green)
+fewer, and polytrauma with TBI (red) was acquired mostly early in the run.
+Depth and run order alone separate the groups about as well as the full
+proteome, which is why they are modelled as covariates.
+
+![CSF: GFAP, S100B and UCHL1 by day after injury against the control range](results/pxd035289/figures/panel_trajectories_reference_ratio.png)
+
+*CSF.* Group means with 95% CIs (pooled-reference ratio); grey band is the
+control mean ± 95% CI. UCHL1 is back in the control range by day 4, GFAP
+and S100B stay above it longer.
+
 ## PXD079127 — plasma polytrauma
 
 Severely injured adults (ISS ≥ 16), blood at admission (< 3 h): isolated
