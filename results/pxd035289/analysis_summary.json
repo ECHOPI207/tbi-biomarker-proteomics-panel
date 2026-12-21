@@ -1,0 +1,832 @@
+{
+  "n_samples": 91,
+  "n_tbi_patients": 21,
+  "n_controls": 11,
+  "samples_per_day": {
+    "0.0": 13,
+    "1.0": 15,
+    "2.0": 13,
+    "4.0": 16,
+    "7.0": 15,
+    "10.0": 8
+  },
+  "normalisations": {
+    "reference_ratio": {
+      "day0_proteome": {
+        "tested": 1082,
+        "fdr05": 695,
+        "panel": [
+          {
+            "gene": "UCHL1",
+            "n_day0": 13,
+            "n_control": 11,
+            "log2fc": 2.7510649822373123,
+            "log2fc_set_adjusted": 2.736040948766873,
+            "p_set_adjusted": 4.467149841440159e-08,
+            "p_mannwhitney": 5.0014713087924855e-05,
+            "auroc": 0.993006993006993,
+            "padj_bh": 4.398143564895491e-06
+          },
+          {
+            "gene": "GFAP",
+            "n_day0": 13,
+            "n_control": 11,
+            "log2fc": 3.8149232963502273,
+            "log2fc_set_adjusted": 3.8659034818202747,
+            "p_set_adjusted": 5.76554447089399e-07,
+            "p_mannwhitney": 0.00010370806926088392,
+            "auroc": 0.972027972027972,
+            "padj_bh": 1.2716248627863167e-05
+          },
+          {
+            "gene": "S100B",
+            "n_day0": 13,
+            "n_control": 11,
+            "log2fc": 4.0069061379028685,
+            "log2fc_set_adjusted": 3.978083804624041,
+            "p_set_adjusted": 5.867092380858833e-06,
+            "p_mannwhitney": 0.00013140410772467505,
+            "auroc": 0.965034965034965,
+            "padj_bh": 5.1195112549106916e-05
+          }
+        ]
+      },
+      "panel_day_vs_control": [
+        {
+          "gene": "GFAP",
+          "day": 0,
+          "n_tbi": 13,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 13,
+          "cross_set_comparison": false,
+          "log2fc_mean": 3.8149232963502273,
+          "log2fc_median": 4.40492529161742,
+          "auroc": 0.972027972027972,
+          "p_mannwhitney": 0.00010370806926088392,
+          "padj_bh": 0.0007884246463480503
+        },
+        {
+          "gene": "GFAP",
+          "day": 1,
+          "n_tbi": 15,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 2.9527609908526413,
+          "log2fc_median": 3.3681139817687464,
+          "auroc": 0.8848484848484849,
+          "p_mannwhitney": 0.0010766328645878014,
+          "padj_bh": 0.002768484508940061
+        },
+        {
+          "gene": "GFAP",
+          "day": 2,
+          "n_tbi": 13,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 3,
+          "cross_set_comparison": true,
+          "log2fc_mean": 2.1154849351105005,
+          "log2fc_median": 2.049920553041659,
+          "auroc": 0.9090909090909091,
+          "p_mannwhitney": 0.0007785233686671808,
+          "padj_bh": 0.0023355701060015425
+        },
+        {
+          "gene": "GFAP",
+          "day": 4,
+          "n_tbi": 16,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 1.3919593381293551,
+          "log2fc_median": 2.1059281436476307,
+          "auroc": 0.7045454545454546,
+          "p_mannwhitney": 0.07980882556361904,
+          "padj_bh": 0.11971323834542856
+        },
+        {
+          "gene": "GFAP",
+          "day": 7,
+          "n_tbi": 15,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 0.9226630886509284,
+          "log2fc_median": 1.2813122168648476,
+          "auroc": 0.6666666666666666,
+          "p_mannwhitney": 0.16112494928905186,
+          "padj_bh": 0.22309608363099487
+        },
+        {
+          "gene": "GFAP",
+          "day": 10,
+          "n_tbi": 8,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 0.14985447591365908,
+          "log2fc_median": 0.6406278296814722,
+          "auroc": 0.5795454545454546,
+          "p_mannwhitney": 0.5998782778968538,
+          "padj_bh": 0.6799080539998024
+        },
+        {
+          "gene": "S100B",
+          "day": 0,
+          "n_tbi": 13,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 13,
+          "cross_set_comparison": false,
+          "log2fc_mean": 4.0069061379028685,
+          "log2fc_median": 4.517287690966981,
+          "auroc": 0.965034965034965,
+          "p_mannwhitney": 0.00013140410772467505,
+          "padj_bh": 0.0007884246463480503
+        },
+        {
+          "gene": "S100B",
+          "day": 1,
+          "n_tbi": 15,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 3.1452236779100065,
+          "log2fc_median": 3.7513808540065816,
+          "auroc": 0.9090909090909092,
+          "p_mannwhitney": 0.0005064996700582339,
+          "padj_bh": 0.0018233988122096424
+        },
+        {
+          "gene": "S100B",
+          "day": 2,
+          "n_tbi": 13,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 3,
+          "cross_set_comparison": true,
+          "log2fc_mean": 2.7288743081790394,
+          "log2fc_median": 2.8656432575065196,
+          "auroc": 0.8811188811188811,
+          "p_mannwhitney": 0.001756570835697869,
+          "padj_bh": 0.003952284380320205
+        },
+        {
+          "gene": "S100B",
+          "day": 4,
+          "n_tbi": 16,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 2.066047043998081,
+          "log2fc_median": 2.5222916623461415,
+          "auroc": 0.8295454545454546,
+          "p_mannwhitney": 0.0045480214772741405,
+          "padj_bh": 0.009096042954548281
+        },
+        {
+          "gene": "S100B",
+          "day": 7,
+          "n_tbi": 15,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 0.9942888606318756,
+          "log2fc_median": 1.5218243995125604,
+          "auroc": 0.6484848484848484,
+          "p_mannwhitney": 0.21291190281150452,
+          "padj_bh": 0.27374387504336295
+        },
+        {
+          "gene": "S100B",
+          "day": 10,
+          "n_tbi": 7,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 0.2670568323639011,
+          "log2fc_median": 0.42842326336788084,
+          "auroc": 0.5584415584415585,
+          "p_mannwhitney": 0.7242332830568124,
+          "padj_bh": 0.7554968749288828
+        },
+        {
+          "gene": "UCHL1",
+          "day": 0,
+          "n_tbi": 13,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 13,
+          "cross_set_comparison": false,
+          "log2fc_mean": 2.7510649822373123,
+          "log2fc_median": 2.7721205752277767,
+          "auroc": 0.993006993006993,
+          "p_mannwhitney": 5.0014713087924855e-05,
+          "padj_bh": 0.0007884246463480503
+        },
+        {
+          "gene": "UCHL1",
+          "day": 1,
+          "n_tbi": 15,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 2.093611743186202,
+          "log2fc_median": 1.7815406684692188,
+          "auroc": 0.9333333333333333,
+          "p_mannwhitney": 0.00022879694052612218,
+          "padj_bh": 0.0010295862323675498
+        },
+        {
+          "gene": "UCHL1",
+          "day": 2,
+          "n_tbi": 13,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 3,
+          "cross_set_comparison": true,
+          "log2fc_mean": 1.3730687869527554,
+          "log2fc_median": 1.1782770663942421,
+          "auroc": 0.7972027972027972,
+          "p_mannwhitney": 0.014960455146298667,
+          "padj_bh": 0.0269288192633376
+        },
+        {
+          "gene": "UCHL1",
+          "day": 4,
+          "n_tbi": 16,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 0.2963016048587763,
+          "log2fc_median": -0.0011425749362607984,
+          "auroc": 0.5625,
+          "p_mannwhitney": 0.6043627146664909,
+          "padj_bh": 0.6799080539998024
+        },
+        {
+          "gene": "UCHL1",
+          "day": 7,
+          "n_tbi": 15,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 0.23582806296701775,
+          "log2fc_median": -0.14487349028323004,
+          "auroc": 0.5393939393939394,
+          "p_mannwhitney": 0.7554968749288828,
+          "padj_bh": 0.7554968749288828
+        },
+        {
+          "gene": "UCHL1",
+          "day": 10,
+          "n_tbi": 8,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 0.9087661112151553,
+          "log2fc_median": 0.8857989838575535,
+          "auroc": 0.7727272727272728,
+          "p_mannwhitney": 0.05062051811277818,
+          "padj_bh": 0.08283357509363702
+        }
+      ],
+      "decay_to_control": {
+        "control_mean_log2": {
+          "GFAP": -3.171603266699124,
+          "S100B": -3.1989989356715665,
+          "UCHL1": -2.10253227269969
+        },
+        "fits": {
+          "GFAP": {
+            "A_log2_excess_day0": 3.7452709117321925,
+            "k_per_day": 0.2433343939046533,
+            "half_life_days": 2.8485376417093917,
+            "k_ci95": [
+              0.15321764632157475,
+              0.40627160443978105
+            ]
+          },
+          "S100B": {
+            "A_log2_excess_day0": 3.9673501987834094,
+            "k_per_day": 0.19006373713122743,
+            "half_life_days": 3.6469196650667213,
+            "k_ci95": [
+              0.12572757530155687,
+              0.2758964953659779
+            ]
+          },
+          "UCHL1": {
+            "A_log2_excess_day0": 2.843035507931533,
+            "k_per_day": 0.387566191443405,
+            "half_life_days": 1.788461418624961,
+            "k_ci95": [
+              0.20528025297342137,
+              0.6389831347254692
+            ]
+          }
+        },
+        "differences": {
+          "k_GFAP_minus_k_S100B": {
+            "estimate": 0.05327065677342588,
+            "ci95": [
+              -0.0383521794059293,
+              0.1842798443216709
+            ],
+            "share_of_bootstrap_below_0": 0.1235
+          },
+          "k_GFAP_minus_k_UCHL1": {
+            "estimate": -0.14423179753875168,
+            "ci95": [
+              -0.3264673431564869,
+              -0.0005412783781047915
+            ],
+            "share_of_bootstrap_below_0": 0.977
+          },
+          "k_S100B_minus_k_UCHL1": {
+            "estimate": -0.19750245431217756,
+            "ci95": [
+              -0.4224750964390453,
+              -0.009940517080344255
+            ],
+            "share_of_bootstrap_below_0": 0.9845
+          }
+        },
+        "n_boot": 2000,
+        "reading": "smaller k = slower decay towards the control level; the thesis hypothesis predicts k_GFAP < k_S100B and k_UCHL1"
+      },
+      "mixed_model_linear_slopes": [
+        {
+          "gene": "GFAP",
+          "n_samples": 80,
+          "n_patients": 21,
+          "slope_log2_per_day": -0.3849087616590425,
+          "ci95": [
+            -0.4666040887190941,
+            -0.30321343459899086
+          ],
+          "p": 2.597381391211281e-20
+        },
+        {
+          "gene": "S100B",
+          "n_samples": 79,
+          "n_patients": 21,
+          "slope_log2_per_day": -0.40932162131836264,
+          "ci95": [
+            -0.48221153855846166,
+            -0.3364317040782636
+          ],
+          "p": 3.5594109480510318e-28
+        },
+        {
+          "gene": "UCHL1",
+          "n_samples": 80,
+          "n_patients": 21,
+          "slope_log2_per_day": -0.2356033836472468,
+          "ci95": [
+            -0.3163409169977548,
+            -0.1548658502967388
+          ],
+          "p": 1.0687049532269547e-08
+        }
+      ],
+      "day0_classifier_within_sets_1_3": {
+        "n_day0": 13,
+        "n_control": 11,
+        "panel": {
+          "auroc_mean": 0.964685314685315,
+          "auroc_range": [
+            0.958041958041958,
+            0.972027972027972
+          ]
+        },
+        "GFAP": {
+          "auroc_mean": 0.962937062937063,
+          "auroc_range": [
+            0.944055944055944,
+            0.972027972027972
+          ]
+        },
+        "S100B": {
+          "auroc_mean": 0.954195804195804,
+          "auroc_range": [
+            0.937062937062937,
+            0.965034965034965
+          ]
+        },
+        "UCHL1": {
+          "auroc_mean": 0.9891608391608392,
+          "auroc_range": [
+            0.979020979020979,
+            0.993006993006993
+          ]
+        }
+      }
+    },
+    "channel_median_centred": {
+      "day0_proteome": {
+        "tested": 1082,
+        "fdr05": 733,
+        "panel": [
+          {
+            "gene": "UCHL1",
+            "n_day0": 13,
+            "n_control": 11,
+            "log2fc": 2.970737803184247,
+            "log2fc_set_adjusted": 3.0038172760668,
+            "p_set_adjusted": 4.870953175827395e-09,
+            "p_mannwhitney": 0.0002089530209431215,
+            "auroc": 0.951048951048951,
+            "padj_bh": 1.0540742672490482e-06
+          },
+          {
+            "gene": "GFAP",
+            "n_day0": 13,
+            "n_control": 11,
+            "log2fc": 4.05393612227736,
+            "log2fc_set_adjusted": 4.1336798091201965,
+            "p_set_adjusted": 2.4621746293983054e-07,
+            "p_mannwhitney": 0.00013140410772467505,
+            "auroc": 0.965034965034965,
+            "padj_bh": 6.497738900021869e-06
+          },
+          {
+            "gene": "S100B",
+            "n_day0": 13,
+            "n_control": 11,
+            "log2fc": 4.251822053926935,
+            "log2fc_set_adjusted": 4.245860131923969,
+            "p_set_adjusted": 2.1526741451066295e-06,
+            "p_mannwhitney": 0.00013140410772467505,
+            "auroc": 0.965034965034965,
+            "padj_bh": 2.2835229656915424e-05
+          }
+        ]
+      },
+      "panel_day_vs_control": [
+        {
+          "gene": "GFAP",
+          "day": 0,
+          "n_tbi": 13,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 13,
+          "cross_set_comparison": false,
+          "log2fc_mean": 4.05393612227736,
+          "log2fc_median": 4.9225243363020965,
+          "auroc": 0.965034965034965,
+          "p_mannwhitney": 0.00013140410772467505,
+          "padj_bh": 0.0009402885942440468
+        },
+        {
+          "gene": "GFAP",
+          "day": 1,
+          "n_tbi": 15,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 3.157590710919276,
+          "log2fc_median": 3.5671280231382463,
+          "auroc": 0.896969696969697,
+          "p_mannwhitney": 0.0007422027993936267,
+          "padj_bh": 0.00222660839818088
+        },
+        {
+          "gene": "GFAP",
+          "day": 2,
+          "n_tbi": 13,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 3,
+          "cross_set_comparison": true,
+          "log2fc_mean": 2.2491370342707007,
+          "log2fc_median": 2.2375006754577704,
+          "auroc": 0.9230769230769231,
+          "p_mannwhitney": 0.000508586601400961,
+          "padj_bh": 0.0018309117650434597
+        },
+        {
+          "gene": "GFAP",
+          "day": 4,
+          "n_tbi": 16,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 1.5761175232864564,
+          "log2fc_median": 2.1553184932046605,
+          "auroc": 0.7784090909090908,
+          "p_mannwhitney": 0.016697614260160337,
+          "padj_bh": 0.027323368789353278
+        },
+        {
+          "gene": "GFAP",
+          "day": 7,
+          "n_tbi": 15,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 1.1705527922269163,
+          "log2fc_median": 1.4865441999268008,
+          "auroc": 0.7393939393939395,
+          "p_mannwhitney": 0.042960146028425,
+          "padj_bh": 0.06444021904263751
+        },
+        {
+          "gene": "GFAP",
+          "day": 10,
+          "n_tbi": 8,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 0.127887423409633,
+          "log2fc_median": 0.7293716176870677,
+          "auroc": 0.5681818181818181,
+          "p_mannwhitney": 0.6574052022968432,
+          "padj_bh": 0.7395808525839486
+        },
+        {
+          "gene": "S100B",
+          "day": 0,
+          "n_tbi": 13,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 13,
+          "cross_set_comparison": false,
+          "log2fc_mean": 4.251822053926935,
+          "log2fc_median": 4.598662175731402,
+          "auroc": 0.965034965034965,
+          "p_mannwhitney": 0.00013140410772467505,
+          "padj_bh": 0.0009402885942440468
+        },
+        {
+          "gene": "S100B",
+          "day": 1,
+          "n_tbi": 15,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 2.807555754495415,
+          "log2fc_median": 3.244093638848632,
+          "auroc": 0.8848484848484849,
+          "p_mannwhitney": 0.0010766328645878014,
+          "padj_bh": 0.002768484508940061
+        },
+        {
+          "gene": "S100B",
+          "day": 2,
+          "n_tbi": 13,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 3,
+          "cross_set_comparison": true,
+          "log2fc_mean": 2.4242312494513785,
+          "log2fc_median": 2.6908470778630154,
+          "auroc": 0.8881118881118881,
+          "p_mannwhitney": 0.0014400049605949178,
+          "padj_bh": 0.003240011161338565
+        },
+        {
+          "gene": "S100B",
+          "day": 4,
+          "n_tbi": 16,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 1.8498136815031192,
+          "log2fc_median": 2.152728233157873,
+          "auroc": 0.8068181818181819,
+          "p_mannwhitney": 0.00828984009268774,
+          "padj_bh": 0.01492171216683793
+        },
+        {
+          "gene": "S100B",
+          "day": 7,
+          "n_tbi": 15,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 0.7955191359947648,
+          "log2fc_median": 0.6957488467802831,
+          "auroc": 0.6121212121212121,
+          "p_mannwhitney": 0.35020138917929555,
+          "padj_bh": 0.4499245852187029
+        },
+        {
+          "gene": "S100B",
+          "day": 10,
+          "n_tbi": 7,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": -0.5971102088121594,
+          "log2fc_median": -0.8958354889780846,
+          "auroc": 0.36363636363636365,
+          "p_mannwhitney": 0.37493715434891906,
+          "padj_bh": 0.4499245852187029
+        },
+        {
+          "gene": "UCHL1",
+          "day": 0,
+          "n_tbi": 13,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 13,
+          "cross_set_comparison": false,
+          "log2fc_mean": 2.970737803184247,
+          "log2fc_median": 2.8161232306176736,
+          "auroc": 0.951048951048951,
+          "p_mannwhitney": 0.0002089530209431215,
+          "padj_bh": 0.0009402885942440468
+        },
+        {
+          "gene": "UCHL1",
+          "day": 1,
+          "n_tbi": 15,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 2.59955475126652,
+          "log2fc_median": 2.467160071537912,
+          "auroc": 0.9393939393939394,
+          "p_mannwhitney": 0.0001863808057632054,
+          "padj_bh": 0.0009402885942440468
+        },
+        {
+          "gene": "UCHL1",
+          "day": 2,
+          "n_tbi": 13,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 3,
+          "cross_set_comparison": true,
+          "log2fc_mean": 1.715381968811624,
+          "log2fc_median": 1.3970848391277606,
+          "auroc": 0.8601398601398602,
+          "p_mannwhitney": 0.003129084687311992,
+          "padj_bh": 0.006258169374623984
+        },
+        {
+          "gene": "UCHL1",
+          "day": 4,
+          "n_tbi": 16,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 0.08881260998507623,
+          "log2fc_median": -0.3230091675364425,
+          "auroc": 0.5340909090909091,
+          "p_mannwhitney": 0.7860794998355147,
+          "padj_bh": 0.8323194704140744
+        },
+        {
+          "gene": "UCHL1",
+          "day": 7,
+          "n_tbi": 15,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 0.04678063431441293,
+          "log2fc_median": -0.16906595028224036,
+          "auroc": 0.5272727272727273,
+          "p_mannwhitney": 0.8355415242251893,
+          "padj_bh": 0.8355415242251893
+        },
+        {
+          "gene": "UCHL1",
+          "day": 10,
+          "n_tbi": 8,
+          "n_control": 11,
+          "n_tbi_in_control_sets": 0,
+          "cross_set_comparison": true,
+          "log2fc_mean": 0.556889528928139,
+          "log2fc_median": 0.17141310249079023,
+          "auroc": 0.6363636363636364,
+          "p_mannwhitney": 0.3510624222698526,
+          "padj_bh": 0.4499245852187029
+        }
+      ],
+      "decay_to_control": {
+        "control_mean_log2": {
+          "GFAP": 3.630576074066333,
+          "S100B": -1.5864790612936295,
+          "UCHL1": 0.7062532799636543
+        },
+        "fits": {
+          "GFAP": {
+            "A_log2_excess_day0": 3.9399195585461984,
+            "k_per_day": 0.22407451577843046,
+            "half_life_days": 3.0933780137913747,
+            "k_ci95": [
+              0.146255369904204,
+              0.35492604112846987
+            ]
+          },
+          "S100B": {
+            "A_log2_excess_day0": 4.053185206053372,
+            "k_per_day": 0.24960097319398544,
+            "half_life_days": 2.777021145751878,
+            "k_ci95": [
+              0.1665480988178065,
+              0.36265671446791325
+            ]
+          },
+          "UCHL1": {
+            "A_log2_excess_day0": 3.270396544223435,
+            "k_per_day": 0.40563590335950533,
+            "half_life_days": 1.708791492122002,
+            "k_ci95": [
+              0.27397711144542797,
+              0.5500694415888598
+            ]
+          }
+        },
+        "differences": {
+          "k_GFAP_minus_k_S100B": {
+            "estimate": -0.02552645741555498,
+            "ci95": [
+              -0.11643005332728909,
+              0.06456745426124133
+            ],
+            "share_of_bootstrap_below_0": 0.685
+          },
+          "k_GFAP_minus_k_UCHL1": {
+            "estimate": -0.18156138758107487,
+            "ci95": [
+              -0.30241502419190414,
+              -0.06372186242206891
+            ],
+            "share_of_bootstrap_below_0": 0.999
+          },
+          "k_S100B_minus_k_UCHL1": {
+            "estimate": -0.1560349301655199,
+            "ci95": [
+              -0.29782783714983013,
+              -0.011699898164456107
+            ],
+            "share_of_bootstrap_below_0": 0.982
+          }
+        },
+        "n_boot": 2000,
+        "reading": "smaller k = slower decay towards the control level; the thesis hypothesis predicts k_GFAP < k_S100B and k_UCHL1"
+      },
+      "mixed_model_linear_slopes": [
+        {
+          "gene": "GFAP",
+          "n_samples": 80,
+          "n_patients": 21,
+          "slope_log2_per_day": -0.39708750944795385,
+          "ci95": [
+            -0.47831033364435294,
+            -0.31586468525155476
+          ],
+          "p": 9.518229061752774e-22
+        },
+        {
+          "gene": "S100B",
+          "n_samples": 79,
+          "n_patients": 21,
+          "slope_log2_per_day": -0.45862558857354085,
+          "ci95": [
+            -0.5377130600961298,
+            -0.37953811705095186
+          ],
+          "p": 6.1919434962340435e-30
+        },
+        {
+          "gene": "UCHL1",
+          "n_samples": 80,
+          "n_patients": 21,
+          "slope_log2_per_day": -0.3151514190904988,
+          "ci95": [
+            -0.4070214362734122,
+            -0.22328140190758544
+          ],
+          "p": 1.774453522247226e-11
+        }
+      ],
+      "day0_classifier_within_sets_1_3": {
+        "n_day0": 13,
+        "n_control": 11,
+        "panel": {
+          "auroc_mean": 0.9520979020979018,
+          "auroc_range": [
+            0.9440559440559441,
+            0.958041958041958
+          ]
+        },
+        "GFAP": {
+          "auroc_mean": 0.9611888111888109,
+          "auroc_range": [
+            0.944055944055944,
+            0.965034965034965
+          ]
+        },
+        "S100B": {
+          "auroc_mean": 0.9611888111888108,
+          "auroc_range": [
+            0.951048951048951,
+            0.965034965034965
+          ]
+        },
+        "UCHL1": {
+          "auroc_mean": 0.9433566433566432,
+          "auroc_range": [
+            0.9300699300699301,
+            0.958041958041958
+          ]
+        }
+      }
+    }
+  },
+  "primary_normalisation": "reference_ratio"
+}
