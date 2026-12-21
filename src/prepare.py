@@ -5,18 +5,17 @@ What the deposited SEARCH archive actually contains (verified by inspection):
 - TMT-11plex quantification: 10 plexes (Set1-Set10) x 11 reporter channels
   = 110 channel columns ("Reporter intensity corrected <ch> Set<n>")
 - summary.txt: 120 raw files (10 sets x 12 fractions)
-- NO channel-to-sample annotation anywhere in the archive, the paper, its
-  (non-existent) supplements, PRIDE metadata, or community SDRF collections.
-  The 91 study samples (80 TBI + 11 controls) therefore cannot be assigned
-  to channels from public sources. This script characterises the channels
-  from the data and stops short of inventing labels; supervised analysis in
-  analysis.py requires data/processed/sample_annotation.csv, whose required
-  format is documented in README.md.
+- No channel-to-sample annotation in the archive, the paper or PRIDE
+  metadata. The map was later provided by the study team on request and is
+  used by src/pxd035289_longitudinal.py from a local, uncommitted file.
+  Channel 1 (126) of every set is the pooled internal reference.
 
 Filters follow the paper's stated practice: remove reverse hits, potential
 contaminants, only-identified-by-site rows, and single-peptide proteins.
-Normalisation: log2 reporter intensity, then per-plex median centring
-(standard TMT practice to remove plex loading differences). No imputation.
+Normalisation: log2 reporter intensity, then per-channel median centring
+(removes channel loading differences; it does not remove protein-specific
+set effects, which is why the longitudinal analysis works on ratios to
+each set's pooled reference). No imputation.
 """
 from __future__ import annotations
 
@@ -83,7 +82,7 @@ def main() -> int:
     iu_all = np.triu_indices(len(rep), k=1)
     report["all_channel_pairs_median_correlation"] = float(np.median(allcorr.values[iu_all]))
 
-    # per-plex median centring on log2 scale
+    # per-channel median centring on log2 scale (each column's own median)
     norm = log2.copy()
     for plex in qc["plex"].unique():
         cols = qc.loc[qc.plex == plex, "column"].tolist()
