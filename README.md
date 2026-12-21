@@ -48,11 +48,21 @@ GFAP and UCHL1 have zero identifications (exact gene match) in both
 fractions; S100B only in the EV fraction (healthy 0/23, PT 21/30, TBI 10/24,
 TBI_PT 22/29). The healthy volunteers were all prepared on plate S2 and every
 patient on S1, so "absent in healthy volunteers" cannot be separated from a
-plate effect. `src/pxd079127_panel_audit.py` checks the raw reports for
-panel proteins hidden in multi-gene protein groups or present only by UniProt
-accession, under run-specific and experiment-wide FDR filters; run it after
-`src/pxd079127_download.py` (the raw reports are 1 GB and 2.9 GB and are not
-committed).
+plate effect.
+
+An audit of the full raw DIA-NN reports (`results/pxd079127/panel_audit.json`;
+code in `src/pxd079127_panel_audit.py`) confirms this:
+
+- **GFAP:** no row in either report carries GFAP as its gene, alone or in a
+  multi-gene group. The GFAP accession P14136 appears in `Protein.Ids` only
+  through two peptides shared with keratins (LALDIEIATYR, FLEQQNK); DIA-NN
+  assigns those rows to KRT8-containing protein groups, none of them
+  proteotypic for GFAP. That is keratin signal, not GFAP evidence.
+- **UCHL1:** no row and no accession match in either report.
+- **S100B:** EV fraction only, from a **single proteotypic peptide**
+  (AMVALIDVFHQYSGR) in 74 runs (108 rows at q < 0.01). Every S100B value in
+  this repository rests on that one peptide, with match-between-runs on, so
+  S100B quantification here is low-confidence.
 
 ### Design: which contrast can show a brain signal
 

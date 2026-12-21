@@ -1,0 +1,203 @@
+{
+  "dataset": "PXD079127",
+  "targets": [
+    "GFAP",
+    "UCHL1",
+    "S100B"
+  ],
+  "fractions": {
+    "neat_plasma": {
+      "file": "report_conventional_final_analysis.tsv",
+      "file_bytes": 993108342,
+      "total_rows": 780028,
+      "genes": {
+        "GFAP": {
+          "rows_total": 0,
+          "rows_single_gene": 0,
+          "rows_multi_gene": 0,
+          "rows_single_gene_q01": 0,
+          "rows_multi_gene_q01": 0,
+          "n_runs_single": 0,
+          "n_runs_multi": 0,
+          "protein_groups_single": {},
+          "protein_groups_multi": {},
+          "genes_strings_multi": {},
+          "n_peptides_single": 0,
+          "n_peptides_multi": 0,
+          "genes_maxlfq_positive_single": 0,
+          "genes_maxlfq_positive_multi": 0,
+          "proteotypic_rows_multi": 0,
+          "accession": "P14136",
+          "accession_in_protein_ids_rows": 14,
+          "accession_in_protein_ids_runs": 14,
+          "accession_rows_q01": 7,
+          "accession_proteotypic_rows": 0,
+          "accession_in_protein_group_rows": 0,
+          "accession_genes_annotation": {
+            "KRT8": 14
+          },
+          "accession_protein_groups": {
+            "P05787;P05787-2": 14
+          },
+          "accession_peptides": [
+            "LALDIEIATYR"
+          ]
+        },
+        "UCHL1": {
+          "rows_total": 0,
+          "rows_single_gene": 0,
+          "rows_multi_gene": 0,
+          "rows_single_gene_q01": 0,
+          "rows_multi_gene_q01": 0,
+          "n_runs_single": 0,
+          "n_runs_multi": 0,
+          "protein_groups_single": {},
+          "protein_groups_multi": {},
+          "genes_strings_multi": {},
+          "n_peptides_single": 0,
+          "n_peptides_multi": 0,
+          "genes_maxlfq_positive_single": 0,
+          "genes_maxlfq_positive_multi": 0,
+          "proteotypic_rows_multi": 0,
+          "accession": "P09936",
+          "accession_in_protein_ids_rows": 0,
+          "accession_in_protein_ids_runs": 0,
+          "accession_rows_q01": 0,
+          "accession_proteotypic_rows": 0,
+          "accession_in_protein_group_rows": 0,
+          "accession_genes_annotation": {},
+          "accession_protein_groups": {},
+          "accession_peptides": []
+        },
+        "S100B": {
+          "rows_total": 0,
+          "rows_single_gene": 0,
+          "rows_multi_gene": 0,
+          "rows_single_gene_q01": 0,
+          "rows_multi_gene_q01": 0,
+          "n_runs_single": 0,
+          "n_runs_multi": 0,
+          "protein_groups_single": {},
+          "protein_groups_multi": {},
+          "genes_strings_multi": {},
+          "n_peptides_single": 0,
+          "n_peptides_multi": 0,
+          "genes_maxlfq_positive_single": 0,
+          "genes_maxlfq_positive_multi": 0,
+          "proteotypic_rows_multi": 0,
+          "accession": "P04271",
+          "accession_in_protein_ids_rows": 0,
+          "accession_in_protein_ids_runs": 0,
+          "accession_rows_q01": 0,
+          "accession_proteotypic_rows": 0,
+          "accession_in_protein_group_rows": 0,
+          "accession_genes_annotation": {},
+          "accession_protein_groups": {},
+          "accession_peptides": []
+        }
+      }
+    },
+    "magnet_ev": {
+      "file": "report_MagNet_final_analysis.tsv",
+      "file_bytes": 2919058391,
+      "total_rows": 2269008,
+      "genes": {
+        "GFAP": {
+          "rows_total": 0,
+          "rows_single_gene": 0,
+          "rows_multi_gene": 0,
+          "rows_single_gene_q01": 0,
+          "rows_multi_gene_q01": 0,
+          "n_runs_single": 0,
+          "n_runs_multi": 0,
+          "protein_groups_single": {},
+          "protein_groups_multi": {},
+          "genes_strings_multi": {},
+          "n_peptides_single": 0,
+          "n_peptides_multi": 0,
+          "genes_maxlfq_positive_single": 0,
+          "genes_maxlfq_positive_multi": 0,
+          "proteotypic_rows_multi": 0,
+          "accession": "P14136",
+          "accession_in_protein_ids_rows": 173,
+          "accession_in_protein_ids_runs": 112,
+          "accession_rows_q01": 22,
+          "accession_proteotypic_rows": 0,
+          "accession_in_protein_group_rows": 0,
+          "accession_genes_annotation": {
+            "KRT4;KRT7;KRT8;KRT80": 88,
+            "KRT3;KRT5;KRT6A;KRT6B;KRT78;KRT79;KRT8;KRT85;VIM": 85
+          },
+          "accession_protein_groups": {
+            "P05787;P05787-2;P08729;P19013;Q6KB66;Q6KB66-2": 88,
+            "P02538;P04259;P05787;P05787-2;P08670;P12035;P13647;P78386;Q5XKE5;Q8N1N4": 85
+          },
+          "accession_peptides": [
+            "FLEQQNK",
+            "LALDIEIATYR"
+          ]
+        },
+        "UCHL1": {
+          "rows_total": 0,
+          "rows_single_gene": 0,
+          "rows_multi_gene": 0,
+          "rows_single_gene_q01": 0,
+          "rows_multi_gene_q01": 0,
+          "n_runs_single": 0,
+          "n_runs_multi": 0,
+          "protein_groups_single": {},
+          "protein_groups_multi": {},
+          "genes_strings_multi": {},
+          "n_peptides_single": 0,
+          "n_peptides_multi": 0,
+          "genes_maxlfq_positive_single": 0,
+          "genes_maxlfq_positive_multi": 0,
+          "proteotypic_rows_multi": 0,
+          "accession": "P09936",
+          "accession_in_protein_ids_rows": 0,
+          "accession_in_protein_ids_runs": 0,
+          "accession_rows_q01": 0,
+          "accession_proteotypic_rows": 0,
+          "accession_in_protein_group_rows": 0,
+          "accession_genes_annotation": {},
+          "accession_protein_groups": {},
+          "accession_peptides": []
+        },
+        "S100B": {
+          "rows_total": 120,
+          "rows_single_gene": 120,
+          "rows_multi_gene": 0,
+          "rows_single_gene_q01": 108,
+          "rows_multi_gene_q01": 0,
+          "n_runs_single": 74,
+          "n_runs_multi": 0,
+          "protein_groups_single": {
+            "P04271": 120
+          },
+          "protein_groups_multi": {},
+          "genes_strings_multi": {},
+          "n_peptides_single": 1,
+          "n_peptides_multi": 0,
+          "genes_maxlfq_positive_single": 120,
+          "genes_maxlfq_positive_multi": 0,
+          "proteotypic_rows_multi": 0,
+          "accession": "P04271",
+          "accession_in_protein_ids_rows": 120,
+          "accession_in_protein_ids_runs": 74,
+          "accession_rows_q01": 108,
+          "accession_proteotypic_rows": 120,
+          "accession_in_protein_group_rows": 120,
+          "accession_genes_annotation": {
+            "S100B": 120
+          },
+          "accession_protein_groups": {
+            "P04271": 120
+          },
+          "accession_peptides": [
+            "AMVALIDVFHQYSGR"
+          ]
+        }
+      }
+    }
+  }
+}
