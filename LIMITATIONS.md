@@ -2,62 +2,70 @@
 
 ## PXD079127 (plasma polytrauma)
 
-- **Panel proteins undetected in neat plasma:** GFAP, S100B and UCHL1 have
-  zero identifications in the neat-plasma DIA-NN report (984 genes total;
-  median 452 quantified per patient). Discovery DIA-MS of unfractionated
-  plasma does not reach these low-abundance brain proteins.
-- **GFAP/UCHL1 undetected even in the EV fraction:** the EV-enriched
-  report (4,528 genes; median 2,405 per patient) also contains zero GFAP
-  and zero UCHL1 identifications. Only S100B is measurable there, and it
-  tracks severe trauma rather than TBI specifically (0% detection in
-  healthy volunteers, 70% in polytrauma without TBI). The 3-protein panel
-  therefore cannot be evaluated as a panel in this dataset at all; the
-  S100B-only model is reported under the pre-registered adaptation rule.
-  Targeted immunoassays remain the sensitive measurement for GFAP/UCHL-1
-  in blood — absence here is a DIA-MS depth limit, not evidence about the
-  analytes' clinical performance.
-- **Cohort scope:** severely injured adults (ISS ≥ 16) at one centre;
-  isolated-TBI patients still have AIShead ≥ 4. No mild TBI, no
-  non-trauma neurological controls. Discrimination estimates do not
-  transfer to emergency-department head-injury triage populations.
-- **Grouping vs paper counts:** deposited grouping lists carry 29 TBI_PT
-  samples vs 22 PT-TBI patients in the paper abstract (all other groups
-  match). Fourteen DIA-NN runs have no grouping entry and were excluded.
-  Analyses use the deposited lists; if 7 TBI_PT samples were excluded by
-  the authors for QC reasons not deposited, estimates could shift.
-- **Small n, wide intervals:** 82 patients in the primary contrast, 53 in
-  the secondary. AUROC CIs are wide; the full-proteome model in particular
-  is at risk of optimism despite nested imputation/scaling, because
-  feature filtering (≥50% detection) uses all samples' detection patterns
-  (unsupervised, but still a mild information leak across folds).
-- **No demographics:** grouping lists contain no sex or age, so fairness
-  slices and confounder adjustment (age, sex, ISS, sampling time) are
-  impossible from deposited data. TBI vs polytrauma groups may differ in
-  injury severity and timing in ways this analysis cannot adjust for.
-- **Missingness:** DIA-MS missing values are abundance-dependent (MNAR).
-  Differential testing requires ≥50% detection in ≥1 group; classification
-  imputes medians within training folds. Proteins near the detection limit
-  are evaluated less fairly than abundant ones.
-- **Reanalysis of processed data:** starts from deposited DIA-NN reports,
-  not from reprocessing raw files; search parameters are the original
-  study's (DIA-NN 1.8.1, library-free, 1% precursor FDR).
+- **Panel not measurable:** GFAP and UCHL1 have zero exact-gene
+  identifications in both fractions; S100B only in the EV fraction. The
+  multi-gene-group and accession-level audit (`src/pxd079127_panel_audit.py`)
+  needs the raw DIA-NN reports and has to be run locally; its output is not
+  yet committed.
+- **FDR level:** the matrices use run-specific precursor and protein-group
+  q-values. With 106+ runs and match-between-runs, experiment-wide filters
+  (Lib.* / Global.* / GG.Q.Value) would be stricter; the audit script reports
+  both, but the matrices were not rebuilt.
+- **Design confounding:** isolated TBI vs polytrauma-no-TBI compares the
+  absence with the presence of extracranial injury. Results from that
+  contrast describe body injury as much as brain injury.
+- **Technical confounding:** polytrauma-with-TBI samples were acquired
+  mostly early in the run sequence (run-order AUROC 0.83 vs polytrauma), and
+  neat-plasma proteins drift with run order within a single group. In the
+  matched contrast group and run order overlap so much that adjusting for
+  run order is unstable (EV: 0 Welch hits, 135 adjusted hits). The paper
+  states randomised acquisition; the run numbers in the file names suggest
+  otherwise, and this was not confirmed with the authors.
+- **Plate:** all healthy volunteers are on plate S2, all patients on S1.
+  Any healthy-vs-patient difference (including "S100B absent in healthy
+  volunteers") is inseparable from plate.
+- **Depth adjustment cuts both ways:** extracranial tissue damage raises the
+  number of leaked proteins, so removing depth may also remove biology.
+  Adjusted and unadjusted results bracket the truth.
+- **Grouping vs paper counts:** 29 TBI_PT samples deposited vs 22 PT-TBI in
+  the paper; 14 neat and 19 EV runs have no grouping entry.
+- **No per-patient covariates:** no age, sex, ISS, time to sampling or
+  outcome per patient. The paper's Table 1 shows controls much younger than
+  patients (about 39 vs 62 years).
+- **Small n:** 59 patients in the primary contrast; wide CIs.
+- **Processed data only:** starts from the deposited DIA-NN reports, not
+  from re-searching raw files.
 
 ## PXD035289 (CSF)
 
-- **Missing sample annotation (blocking):** no TMT channel-to-sample
-  mapping in the SEARCH archive, the paper, PRIDE metadata or community
-  SDRF collections. The 91 samples cannot be assigned to the 110 channels
-  from public sources; supervised CSF results are therefore not reported,
-  and labels were not inferred from expression data (that would make
-  classifier evaluation circular).
-- **Small cohort, repeated measures:** 16 severe-TBI patients (days 0–10)
-  and 11 controls; effective n = 27 subjects. Patient-grouped CV is used
-  wherever classification runs.
-- **CSF, not blood:** CSF abundance does not establish blood-test
-  performance. The PXD079127 plasma results and any future PXD035289 CSF
-  results answer different questions and are not pooled.
-- **Persistence inference:** CSF trajectories reflect production, release,
-  clearance and dilution jointly. A slower decay would be consistent with,
-  but would not prove, proteolytic resistance from structural burial.
-- **Reanalysis of processed data:** starts from deposited MaxQuant SEARCH
-  outputs, not from reprocessing the 99 RAW files.
+- **Channel map:** provided by the study team, not public; kept out of the
+  repository. It lists 21 TBI patient IDs where the paper reports 16; five
+  IDs have a day-0 sample only. Five channels are labelled `D10_T` without
+  an explanation and are excluded; one of them (Set 10, 127C) carries a full
+  signal (about 1.2× the median channel), so a real sample of unknown
+  identity is excluded. One channel the map marks blank (Set 9, 128C) has
+  about 2% of the median channel intensity.
+- **Batch design:** controls and day-0 samples sit only in Sets 1–3; days
+  1–10 only in Sets 4–10. Only day 0 vs control is a within-set comparison.
+  Later-day comparisons rely on the pooled reference being identical across
+  sets.
+- **Control CSF differs in source:** controls are elective neurosurgery
+  patients, TBI CSF comes from ventricular drains collected over 24 h. Many
+  proteins differ between the two for reasons unrelated to injury (695 of
+  1,082 at FDR < 0.05 on day 0).
+- **Uneven input:** the facility sheet lists different peptide amounts per
+  sample and channel totals vary from about 0.16× to 5× the median channel;
+  channel-median centring corrects global loading only.
+- **Sampling is not random over time:** which patients have a sample on a
+  given day depends on how long their drain stayed in, so day-wise groups
+  differ in composition. The decay model and patient-cluster bootstrap
+  account for repeated measures, not for this selection.
+- **Decay model:** a single exponential towards the control mean, pooled
+  across patients; patient-level variation in peak height is not modelled.
+- **TMT ratio compression:** fold changes are underestimates.
+- **CSF is not blood:** CSF kinetics do not establish blood-test
+  performance.
+- **Persistence vs mechanism:** a slower decay is consistent with, but
+  does not show, resistance to proteolysis; clearance and release also
+  shape CSF levels.
+- **Processed data only:** starts from the deposited MaxQuant tables.
